@@ -16,7 +16,6 @@ simulador-motor-hidrogenio/
 ├── engine.js        # Lógica de funcionamento e cálculos do motor a hidrogênio
 ├── drive.js         # Simulação de condução, desempenho e dinâmica do veículo
 ├── model3d.js       # Renderização e controle do modelo 3D no navegador
-├── pagina-00.txt    # Conteúdo complementar (páginas 00 a 04)
 └── README.md        # Documentação do projeto
 ```
 
